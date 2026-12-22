@@ -42,9 +42,9 @@ def sendSMS(num, message, api):
   if data.get("success") == True:
     print("[+] Message sent successfully!!")
   else:
-    print("[-] Error:" + data.get("error"))
+    print("[-] Error: " + data.get("error"))
 
-  print(resp.json())
+
 
 
 def verification(num,mess, api):
@@ -64,7 +64,7 @@ parser = argparse.ArgumentParser(
                     description='This program can send one SMS per day completly free',
                     epilog='Author @Gh0stInTh3Sh3ll-sh')
 
-parser.add_argument('-n', '--number', help="Number of the objective\nExample: --number +11111111111")
+parser.add_argument('-n', '--number', required=True, help="Number of the objective\nExample: --number +11111111111")
 parser.add_argument('-f', '--file', help="Text file with the message\n Example: --file archive.txt")
 args = parser.parse_args()
 
@@ -82,7 +82,6 @@ with sync_playwright() as p:
 
 args.number = args.number.strip().replace("+",'')
 
-print(args.number)
 
 if args.file == None and args.number != None:
   message = input("Enter the message: \n")
