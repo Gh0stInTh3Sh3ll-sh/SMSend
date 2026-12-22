@@ -1,0 +1,295 @@
+└──╼ $python scrap.py 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+  <title>Purchase Quota</title>
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="stylesheet" type="text/css" href="/css/shared.css?v=20200516">
+
+  
+<meta name="robots" content="noindex" />
+
+<link rel="canonical" href="https://textbelt.com/purchase/">
+<link rel="stylesheet" type="text/css" href="/css/forms.css?v=20240212">
+<style>
+  .pricing-options-placeholder {
+    color: #aaa;
+    min-height: 9em;
+  }
+
+  .show-without-key {
+    line-height: 3;
+  }
+
+  .svg-check {
+    fill: #b2ade8;
+    width: 0.9em;
+    height: 0.9em;
+    margin-right: 0.5em;
+  }
+</style>
+
+</head>
+<body>
+
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="brand"><a href="/"><img alt="Textbelt" src="/images/logo_black_transparent.png" /></a></div>
+      <div class="nav-links">
+        <ul>
+          <li>Services
+            <ul>
+              <a href="/" class="item"><li>SMS</li></a>
+              <a href="/otp-sms-verification-api/" class="item"><li>Mobile Verification</li></a>
+              <a href="/sms-charts/" class="item"><li>Charts &amp; Alerts MMS</li></a>
+            </ul>
+          </li>
+          
+          <span class="mobile-only">
+            <li>Account
+              <ul>
+                <a href="/purchase/?generateKey=1"><li>Create API key</li></a>
+                <a href="/purchase/"><li>Refill Key</li></a>
+              </ul>
+            </li>
+            <a href="/purchase/"><li>Pricing</li></a>
+          </span>
+          <span class="mobile-hidden">
+            <a href="/purchase/"><li>Pricing</li></a>
+            <a href="https://docs.textbelt.com/"><li>Documentation</li></a>
+            <a href="/about/" class="ui item"><li>About Us</li></a>
+          </span>
+          
+          <li>Support
+            <ul>
+              <a href="mailto:support@textbelt.com" class="item"><li>Contact Us</li></a>
+              <a href="https://docs.textbelt.com/faq" class="item"><li>FAQ</li></a>
+              <a href="https://www.github.com/typpo/textbelt" class="item"><li>Open Source</li></a>
+            </ul>
+          </li>
+          <span class="mobile-hidden">
+            <a href="/purchase/"><li>Add Funds</li></a>
+            <a href="/purchase/?generateKey=1"><li><strong>Create API key</strong></li></a>
+          </span>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+<div class="header header-small centered">
+  <h1>Purchase SMS credits</h1>
+</div>
+<div class="page-container">
+  <p>
+    <svg aria-hidden="true" class="svg-check" height="16" viewBox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M8 16A8 8 0 1 1 8 0a8 8 0 0 1 0 16zm3.083-11.005L7 9.085 5.207 7.294a1 1 0 0 0-1.414 1.414l2.5 2.5a1 1 0 0 0 1.414 0l4.79-4.798a1 1 0 1 0-1.414-1.414z" fill-rule="evenodd"></path></svg>
+    <strong>An SMS provider you can trust.</strong> Textbelt has worked with thousands of developers and businesses since 2012.
+  </p>
+  <p>
+    <svg aria-hidden="true" class="svg-check" height="16" viewBox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M8 16A8 8 0 1 1 8 0a8 8 0 0 1 0 16zm3.083-11.005L7 9.085 5.207 7.294a1 1 0 0 0-1.414 1.414l2.5 2.5a1 1 0 0 0 1.414 0l4.79-4.798a1 1 0 1 0-1.414-1.414z" fill-rule="evenodd"></path></svg>
+    <strong> 30-day guarantee.</strong> If you're not happy within 30 days of purchase, we'll refund your unused text messages.
+  </p>
+  <p>
+    <svg aria-hidden="true" class="svg-check" height="16" viewBox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M8 16A8 8 0 1 1 8 0a8 8 0 0 1 0 16zm3.083-11.005L7 9.085 5.207 7.294a1 1 0 0 0-1.414 1.414l2.5 2.5a1 1 0 0 0 1.414 0l4.79-4.798a1 1 0 1 0-1.414-1.414z" fill-rule="evenodd"></path></svg>
+    <a href="mailto:sales@textbelt.com">Contact sales</a> for inquiries or custom packages.
+  </p>
+  <div>
+    <form style="padding-top: 2em">
+      <div class="form-group">
+        <div class="col form-label">
+          <strong>API key</strong>
+        </div>
+        <div class="col">
+          <div class="input-icon">
+            <i>&#x1f512;</i>
+            <input id="api-key" class="input-key" type="text" name="key" placeholder="Enter your Textbelt key" />
+          </div>
+          <span class="show-without-key" style="display: none">or <a class="js-generate-new-key" href="#">generate a new API key</a></span>
+          <span class="show-with-new-key" style="display: none; margin-left:2em">^ Your new API key. Save it!</span>
+        </div>
+      </div>
+      <div class="form-group">
+        <div class="col form-label">
+          <strong>SMS to</strong>
+        </div>
+        <div class="col">
+          <select id="select-region" class="form-control js-select-region">
+            <option value="">Select...</option>
+            <option value="NA">US/Canada</option>
+            <option value="EUR">Europe</option>
+            <option value="ASO">Asia/Oceania</option>
+            <option value="MEA">Middle East/Africa</option>
+            <option value="SA">Americas</option>
+            <option value="worldwide">Worldwide</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <div class="col form-label align-top">
+          <strong>Cost</strong>
+        </div>
+        <div id="pricing-options-container" class="col">
+          <div class="pricing-options-placeholder">Select your location to get prices</div>
+        </div>
+      </div>
+      <div class="form-group">
+        <div class="col form-label"></div>
+        <div class="col">
+          <div class="pay-container">
+            <div class="pay-option centered">
+              <button id="stripe-button" class="cta teal">Pay with Credit Card</button>
+            </div>
+            <div class="pay-option centered">
+              or
+            </div>
+            <div class="pay-option centered">
+              <div id="paypal-button"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+  <p>
+    SMS that contain URLs require additional permissions granted by filling out a simple <a href="https://textbelt.com/whitelist/">form</a>.
+  </p>
+  <p>
+    Credit cards are processed by <a href="https://stripe.com">Stripe</a> and are not stored on our servers.  This is a one-time charge.  By purchasing you are bound by our <a href="/tos">Terms of Service</a>.
+  </p>
+</div>
+
+
+
+<footer>
+  <div class="footer-content">
+    &copy; Alioth LLC &middot; <a href="/privacy/">Privacy &amp; Compliance</a> &middot; <a href="/tos/">Terms of Service</a>
+  </div>
+</footer>
+
+
+
+
+
+<script src="https://js.stripe.com/v3/" defer></script>
+<script>
+function handleTabClick() {
+  tabName = this.getAttribute('data-tab');
+  document.querySelectorAll('.tab-content').forEach(function(contentElt) {
+    if (contentElt.getAttribute('data-tab') == tabName) {
+      contentElt.style.display = 'block';
+    } else {
+      contentElt.style.display = 'none';
+    }
+  });
+
+  document.querySelectorAll('.tabs li').forEach(function(tabElt) {
+    tabElt.classList.remove('active');
+  });
+  this.classList.add('active');
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('.tabs li').forEach(function(tabElt) {
+    tabElt.addEventListener('click', handleTabClick);
+  });
+});
+
+</script>
+
+
+
+
+<script src="https://www.paypalobjects.com/api/checkout.js" defer></script>
+<script src="/js/base_pricing.js" defer></script>
+<script src="/js/checkout.js?v=20240212" defer></script>
+
+
+<script type="text/javascript">
+// Create a queue to push events and stub all methods
+window.analytics || (window.analytics = {});
+window.analytics_queue || (window.analytics_queue = []);
+(function() {
+  var methods = ['identify', 'track', 'trackLink', 'trackForm', 'trackClick', 'trackSubmit', 'page', 'pageview', 'ab', 'alias', 'ready', 'group', 'on', 'once', 'off'];
+
+  var factory = function(method) {
+    return function () {
+      var args = Array.prototype.slice.call(arguments);
+      args.unshift(method);
+      analytics_queue.push(args);
+      return window.analytics;
+    };
+  };
+
+  for (var i = 0; i < methods.length; i++) {
+    var method = methods[i];
+    window.analytics[method] = factory(method);
+  }
+})();
+
+// Load analytics.js after everything else
+analytics.load = function(callback) {
+  var script = document.createElement('script');
+  script.async = true;
+  script.type = 'text/javascript';
+  script.src = 'https://cdnjs.cloudflare.com/ajax/libs/analytics.js/2.9.1/analytics.min.js';
+  if (script.addEventListener) {
+    script.addEventListener('load', function(e) {
+      if (typeof callback === 'function') {
+        callback(e);
+      }
+    }, false);
+  } else {  // IE8
+    script.onreadystatechange = function () {
+      if (this.readyState == 'complete' || this.readyState == 'loaded') {
+        callback(window.event);
+      }
+    };
+  }
+  var firstScript = document.getElementsByTagName('script')[0];
+  firstScript.parentNode.insertBefore(script, firstScript);
+};
+
+analytics.load(function() {
+  analytics.initialize({
+    'Google Analytics': {
+       trackingId: 'UA-67062940-1'
+     },
+     'Mixpanel': {
+       token: '6e6e6b71ed5ada4504c52d915388d73d'
+     }
+  });
+
+  // Loop through the interim analytics queue and reapply the calls to their
+  // proper analytics.js method.
+  while (window.analytics_queue.length > 0) {
+    var item = window.analytics_queue.shift();
+    var method = item.shift();
+    if (analytics[method]) analytics[method].apply(analytics, item);
+  }
+});
+analytics.page();
+</script>
+
+
+<script>
+	analytics.track('purchase page', {nonInteraction: 1});
+</script>
+
+</body>
+</html>
+
